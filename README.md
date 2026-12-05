@@ -240,4 +240,6 @@ Issues and pull requests are welcome.
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE). Copyright © 2026 FrontieraLabs.
+MIT — see [`LICENSE`](LICENSE). Copyright © 2026 [Frontiera Labs](https://www.frontieralabs.com/).
+
+brainiphy is built and maintained by [Frontiera Labs](https://www.frontieralabs.com/), which uses it as the base of its [AI knowledge systems for companies](https://www.frontieralabs.com/services/ai-knowledge-systems).
